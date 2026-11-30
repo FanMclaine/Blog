@@ -50,17 +50,17 @@ import { withUserConfig } from "../utils/config-overlay.ts";
  */
 export const musicConfig: MusicConfig = withUserConfig("music", {
 	enable: true,
-	provider: "mixed",
+	provider: "local",
 	// tracks: [
-	// 	{
-	// 		id: "custom-1",
-	// 		title: "示例曲目",
-	// 		artist: "艺术家",
-	// 		cover: "/assets/music/cover/example.webp",
-	// 		source: "/assets/music/url/example.mp3",
-	// 		duration: 240,
-	// 	},
-	// ],
+	//	{
+	//		id: "custom-1",
+	//		title: "示例曲目",
+	//		artist: "艺术家",
+	//		cover: "/assets/music/cover/example.webp",
+	//		source: "/assets/music/url/example.mp3",
+	//		duration: 240,
+	//	},
+	//]
 	meting: {
 		server: "netease",
 		type: "playlist",

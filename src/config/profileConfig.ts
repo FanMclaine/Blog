@@ -6,21 +6,26 @@ import { withUserConfig } from "../utils/config-overlay.ts";
  * 类型见 src/types/config.ts。
  */
 export const profileConfig: ProfileConfig = withUserConfig("profile", {
-	avatar: "assets/images/demo-avatar.webp", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
+	avatar: "assets/images/avatar1.png", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
 	name: "Mclaine",
-	bio: "Larping as a polymath engineer, computer generalist, open-source contributor. 我不知道该怎么办了。✒️ 🎨 💻 🎧 🌐",
+	bio: "Larping as a polymath engineer, computer generalist. 我不知道该怎么办了。",
 	links: [
 		{
-			name: "Discord",
-			icon: "fa7-brands:discord", // Visit https://icones.js.org/ for icon codes
+			name: "mclnoot@duck.com",
+			icon: "fa7-solid:envelope", // Visit https://icones.js.org/ for icon codes
 			// You will need to install the corresponding icon set if it's not already included
 			// `pnpm add @iconify-json/<icon-set-name>`
-			url: "https://x.com",
+			// list of supported icons: "@iconify-json/fa7-brands": "^1.2.4",
+			//"@iconify-json/fa7-solid": "^1.2.5",
+			//"@iconify-json/material-symbols": "^1.2.101",
+			//"@iconify-json/simple-icons": "^1.2.104",
+			//"@iconify-json/ic": "^1.2.4",
+			url: "mailto:mclnoot@duck.com",
 		},
 		{
 			name: "Steam",
 			icon: "fa7-brands:steam",
-			url: "https://store.steampowered.com",
+			url: "https://steamcommunity.com/id/sussy_yoshi/",
 		},
 		{
 			name: "GitHub",
@@ -28,9 +33,9 @@ export const profileConfig: ProfileConfig = withUserConfig("profile", {
 			url: "https://github.com/FanMclaine",
 		},
 		{
-			name: "LastFM",
-			icon: "fa7-brands:lastfm",
-			url: "https://github.com/FanMclaine",
+			name: "Fediverse",
+			icon: "fa7-brands:fediverse",
+			url: "https://miruku.cafe",
 		},
 	],
 });

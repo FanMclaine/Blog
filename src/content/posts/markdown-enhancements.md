@@ -1,9 +1,9 @@
 ---
 title: Shirone Markdown Example Library
 published: 2026-08-19
-pinned: true
+pinned: false
 description: A comprehensive, consolidated library of Shirone Markdown examples and authoring syntax.
-tags: [Demo, Markdown, Extensions, Theme, Shirone]
+tags: [Demo, Markdown, Template]
 series: markdown-syntax-guide
 seriesOrder: 3
 category: Guides

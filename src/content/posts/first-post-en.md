@@ -1,9 +1,9 @@
 ---
-title: My texts and why's of this website's existence
+title: Finally Using A Web Framework To Start Blogging
 published: 2026-08-23
-description: "Just a chill warm-up article/blog for this website"
+description: "Just a chill warm-up article for this website. Documenting my switch from static HTML to Astro 6."
 image: ""
-tags: [Laid-back, Blog, Astro.js]
+tags: [Laid-back, Blogging, Astro.js]
 category: "Vibes"
 draft: false
 lang: "en"

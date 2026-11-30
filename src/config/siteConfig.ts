@@ -31,7 +31,7 @@ export const siteConfig: SiteConfig = withUserConfig("site", {
 	// IANA time zone for precise post and moment timestamps. It is independent of lang.
 	timeZone: "Asia/Shanghai",
 	themeColor: {
-		hue: 320, // Default hue 0-360. 站点设计默认粉紫（偏二次元）；262 紫 / 345 粉 也可选
+		hue: 325, // Default hue 0-360. 站点设计默认粉紫（偏二次元）；262 紫 / 345 粉 也可选
 		fixed: false, // Hide the theme color picker for visitors
 		// Dynamic Material 3 palette style (TonalSpot/Vibrant/Content/Expressive/Rainbow/FruitSalad/Monochrome/Neutral/Fidelity)
 		style: "tonalSpot",
@@ -72,21 +72,23 @@ export const siteConfig: SiteConfig = withUserConfig("site", {
 			enable: true,
 			title: "哈咯！ I'm Mclaine",
 			subtitle: [
+				"🎨 💻 🎧 🌐",
 				"Hobbyist Software Developer",
 				"Aspiring Computer Engineer",
 				"CTF Player // Cybersecurity Enthusiast",
 				"Avid Rhythm Gamer",
 				"Touhou Non-larper",
+				"Open Source Contributor",
 			],
 			typewriter: {
 				// 副标题逐字显示；关闭后直接显示完整副标题。
 				enable: true,
 				// 打字速度（每个字符间隔，毫秒）。
-				speed: 100,
+				speed: 69,
 				// 回退反向删除速度（每个字符间隔，毫秒）。
-				deleteSpeed: 67,
+				deleteSpeed: 41,
 				// 打字完成后停顿时间，单位为毫秒。
-				pauseTime: 2000,
+				pauseTime: 2500,
 				// 完成后是否循环播放；关闭表示只播放一次。
 				loop: true,
 			},
@@ -121,7 +123,7 @@ export const siteConfig: SiteConfig = withUserConfig("site", {
 	},
 	favicon: [
 		// 浏览器标签页图标，路径相对于 public 目录。
-		{ src: "/logo/icon.webp" },
+		{ src: "/logo/icon2.webp" },
 	],
 });
 
