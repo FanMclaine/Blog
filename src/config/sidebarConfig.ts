@@ -28,11 +28,23 @@ export const sidebarConfig: SidebarConfig = withUserConfig("sidebar", {
 	side: "left",
 	components: [
 		{ type: "profile", enable: true, slot: "top" },
-		{ type: "music", enable: true, slot: "top" },
-		{ type: "announcement", enable: true, slot: "top", pages: ["home"] },
+		{
+			type: "music",
+			enable: true,
+			slot: "top",
+			column: "secondary",
+			pages: ["home", "about", "moments", "albums"],
+		},
+		{
+			type: "announcement",
+			enable: true,
+			slot: "top",
+			column: "secondary",
+			pages: ["home"],
+		},
 		{
 			type: "categories",
-			enable: true,
+			enable: false,
 			slot: "sticky",
 			collapseAfter: 5,
 			pages: [
@@ -54,7 +66,7 @@ export const sidebarConfig: SidebarConfig = withUserConfig("sidebar", {
 		},
 		{
 			type: "series",
-			enable: true,
+			enable: false,
 			slot: "sticky",
 			collapseAfter: 5,
 			pages: [
@@ -77,8 +89,8 @@ export const sidebarConfig: SidebarConfig = withUserConfig("sidebar", {
 		{
 			type: "tags",
 			enable: true,
-			slot: "sticky",
-			collapseAfter: 6,
+			slot: "top",
+			collapseAfter: 67,
 			pages: [
 				"home",
 				"archive",
@@ -98,12 +110,12 @@ export const sidebarConfig: SidebarConfig = withUserConfig("sidebar", {
 		},
 		{
 			type: "stats",
-			enable: true,
+			enable: false,
 			slot: "top",
 			column: "secondary",
 			pages: ["home", "archive", "categories", "tags"],
 		},
-		{ type: "calendar", enable: true, slot: "top", column: "secondary" },
+		{ type: "calendar", enable: false, slot: "top", column: "secondary" },
 		{
 			type: "toc",
 			enable: true,

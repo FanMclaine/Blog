@@ -55,8 +55,8 @@ export const compassData: CompassShelf[] = [
 				icon: "material-symbols:menu-book-rounded",
 			},
 			{
-				label: "Stack Overflow",
-				href: "https://stackoverflow.com",
+				label: "Google Gemini",
+				href: "https://gemini.google.com",
 				note: "Q&A and debugging",
 			},
 		],
@@ -91,9 +91,9 @@ export const compassData: CompassShelf[] = [
 		icon: "material-symbols:build-outline-rounded",
 		entries: [
 			{
-				label: "Squoosh",
-				href: "https://squoosh.app",
-				note: "Image compression & conversion",
+				label: "Remove.bg",
+				href: "https://www.remove.bg",
+				note: "Background removal & image optimization",
 			},
 			{
 				label: "Regex101",

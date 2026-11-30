@@ -7,9 +7,9 @@ import type { ProjectItem } from "@/types/projectsConfig";
 export const projectsData: ProjectItem[] = [
 	{
 		key: "shirone",
-		title: "Shirone",
+		title: "This Website: Shirone",
 		summary:
-			"An Astro blog theme shaped around an M3E component system, expressive content, and resilient client navigation.",
+			"Based by an Astro blog theme shaped around an M3E component system, expressive content, and resilient client navigation.",
 		category: "theme",
 		phase: "building",
 		technologies: ["Astro", "Svelte", "TypeScript", "Tailwind CSS"],
@@ -21,25 +21,14 @@ export const projectsData: ProjectItem[] = [
 		year: "2026",
 	},
 	{
-		key: "folkpatch",
-		title: "FolkPatch",
+		key: "larp",
+		title: "OSIRF: Open Source Intelligence Reconnaissance Framework",
 		summary: "A kernel-level root solution for Android, built on APatch.",
-		category: "android",
-		phase: "building",
-		technologies: ["Kotlin", "APatch", "Android"],
-		icon: "material-symbols:terminal-rounded",
-		repository: "https://github.com/LyraVoid/FolkPatch",
-	},
-	{
-		key: "kernelpatch",
-		title: "KernelPatch",
-		summary:
-			"A kernel patch framework that powers APatch-style root on Android by loading code into the running kernel.",
-		category: "android",
+		category: "cybersecurity",
 		phase: "shipped",
-		technologies: ["C", "Linux Kernel", "Android"],
-		icon: "material-symbols:extension-outline-rounded",
-		repository: "https://github.com/lyravoid/KernelPatch",
+		technologies: ["Python", "Shodan", "API"],
+		icon: "material-symbols:terminal-rounded",
+		repository: "https://github.com/FanMClaine/OSIRF",
 	},
 ];
 

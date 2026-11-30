@@ -1,7 +1,6 @@
 <script lang="ts">
 import { localIconCollections } from "virtual:shirone-icons";
-import OfflineIcon from "@shirone/iconify-offline";
-import { addCollection } from "@shirone/iconify-offline-functions";
+import OfflineIcon, { addCollection } from "@shirone/iconify-offline";
 
 import type { IconProps } from "./Icon.svelte";
 

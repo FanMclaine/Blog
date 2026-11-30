@@ -1,4 +1,4 @@
-import { defineConfig } from "astro/config";
+import { defineConfig, passthroughImageService } from "astro/config";
 import shirones from "./src/integration/index.ts";
 
 // The integration drives every mode, this repository included: integrations,
@@ -8,4 +8,19 @@ import shirones from "./src/integration/index.ts";
 // stay in lockstep (see `src/config/README.md`).
 export default defineConfig({
 	integrations: [shirones()],
+	image: {
+		service: passthroughImageService(),
+	},
+	vite: {
+		optimizeDeps: {
+			exclude: [
+				"@iconify/svelte",
+				"@shirone/iconify-offline",
+				"@shirone/iconify-offline-functions",
+			],
+		},
+		ssr: {
+			noExternal: ["@iconify/svelte"],
+		},
+	},
 });
