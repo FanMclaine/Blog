@@ -32,8 +32,7 @@ export const sidebarConfig: SidebarConfig = withUserConfig("sidebar", {
 			type: "music",
 			enable: true,
 			slot: "top",
-			column: "secondary",
-			pages: ["home", "about", "moments", "albums"],
+			column: "primary",
 		},
 		{
 			type: "announcement",
@@ -44,8 +43,9 @@ export const sidebarConfig: SidebarConfig = withUserConfig("sidebar", {
 		},
 		{
 			type: "categories",
-			enable: false,
-			slot: "sticky",
+			enable: true,
+			slot: "top",
+			column: "secondary",
 			collapseAfter: 5,
 			pages: [
 				"home",

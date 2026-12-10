@@ -14,11 +14,11 @@ import type { TrackDescriptor } from "@/types/musicConfig";
  */
 export const musicTracks: readonly TrackDescriptor[] = [
 	{
-		id: "tuyu",
-		title: "やっぱり雨は降るんだね",
-		artist: "TUYU",
-		cover: "/assets/music/cover/tuyu.jpg",
-		source: "/assets/music/url/tuyu.mp4",
-		duration: 246,
+		id: "melt",
+		title: "メルト (CPK! Remix)",
+		artist: "ryo (supercell) & HATSUNE MIKU",
+		cover: "/assets/music/cover/melt.jpg",
+		source: "/assets/music/url/melt.mp3",
+		duration: 270,
 	},
 ];
