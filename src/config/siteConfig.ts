@@ -10,7 +10,7 @@ import { withUserConfig } from "../utils/config-overlay.ts";
  * 类型见 src/types/config.ts。
  */
 export const siteConfig: SiteConfig = withUserConfig("site", {
-	site: "https://mclaine.pages.dev/",
+	site: "https://mclaine-blog.pages.dev/",
 	base: "/",
 	title: "Mclaine",
 	subtitle: "my mildly niche digital space",
@@ -34,7 +34,7 @@ export const siteConfig: SiteConfig = withUserConfig("site", {
 		hue: 325, // Default hue 0-360. 站点设计默认粉紫（偏二次元）；262 紫 / 345 粉 也可选
 		fixed: false, // Hide the theme color picker for visitors
 		// Dynamic Material 3 palette style (TonalSpot/Vibrant/Content/Expressive/Rainbow/FruitSalad/Monochrome/Neutral/Fidelity)
-		style: "tonalspot",
+		style: "TonalSpot",
 		// Design spec version: "2021" (MD3) or "2025" (M3 Expressive)。角色集一致，
 		// 差异仅在调色板派生（库的 colorSpec 静态为 2025 委托）
 		spec: "2025",
@@ -72,7 +72,6 @@ export const siteConfig: SiteConfig = withUserConfig("site", {
 			enable: true,
 			title: "哈咯！ I'm Mclaine",
 			subtitle: [
-				"🎨 💻 🎧 🌐",
 				"Hobbyist Software Developer",
 				"Aspiring Computer Engineer",
 				"CTF Player // Cybersecurity Enthusiast",
