@@ -35,7 +35,7 @@ export const profileConfig: ProfileConfig = withUserConfig("profile", {
 		{
 			name: "Fediverse",
 			icon: "fa7-brands:fediverse",
-			url: "https://miruku.cafe",
+			url: "https://miruku.cafe/@Mclnoot",
 		},
 	],
 });
