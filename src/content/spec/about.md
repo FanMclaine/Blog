@@ -2,6 +2,8 @@
 # ✦ hello, internet stranger!
 
 I'm Mclaine, better known on many online spaces as **Mclnoot_** or **FanMclaine**.
+<br>
+我是 Mclaine；在许多网络空间里，我更为人熟知的名字是 Mclnoot_ 或 FanMclaine。
 <br><br>
 I'm a larper, tinkerer, and lifelong collector of random interests.
 <br>

@@ -8,7 +8,7 @@ import { withUserConfig } from "../utils/config-overlay.ts";
 export const announcementConfig: AnnouncementConfig = withUserConfig(
 	"announcement",
 	{
-		title: "", // 公告标题，填空使用 i18n 字符串 Key.announcement
+		title: "重要通知!", // 公告标题，填空使用 i18n 字符串 Key.announcement
 		content:
 			"This website will be work in progress for an indefinite amount of time ;D", // 公告内容
 		closable: false, // 允许用户关闭公告
