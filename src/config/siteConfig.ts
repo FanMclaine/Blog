@@ -70,7 +70,7 @@ export const siteConfig: SiteConfig = withUserConfig("site", {
 		homeText: {
 			// 仅在首页 Banner 中显示，标题与副标题会上下居中排列。
 			enable: true,
-			title: "哈咯！ I'm Mclaine",
+			title: "哈喽！ I'm Mclaine",
 			subtitle: [
 				"Hobbyist Software Developer",
 				"Aspiring Computer Engineer",
