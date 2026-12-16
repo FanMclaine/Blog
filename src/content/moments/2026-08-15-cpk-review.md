@@ -5,6 +5,7 @@ mood: material-symbols:sentiment-excited-outline-rounded
 tags:
   - movie review
   - life
+  - doomsday
 images:
   - src: /images/moments/cpk/cpk.jpg
     alt: Kaguyahime movie poster
