@@ -4,6 +4,7 @@ pinned: false
 mood: material-symbols:sentiment-excited-outline-rounded
 tags:
   - movie review
+  - media
   - life
   - doomsday
 images:
