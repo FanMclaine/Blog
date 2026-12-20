@@ -3,7 +3,7 @@ title: Finally Using A Web Framework To Start Blogging
 published: 2026-08-23
 description: "Just a chill warm-up article for this website. Documenting my switch from static HTML to Astro 6."
 image: ""
-tags: [Laid-back, Blogging, Astro.js]
+tags: [Blogging, Astro 6, Web Development]
 category: "Vibes"
 draft: false
 lang: "en"
@@ -38,6 +38,12 @@ At first, I tried the [Navfolio]() theme because it kinda resembles my philosoph
 Oh and I should definitely mention the music player, the only reason i picked this theme over its similar themes is because of its music player! Sure, i had to figure out what a meting api is and scour everywhere on the chinese internet for my favorite song, but i guess it was worth it.
 
 Just shows how much this theme could meet my needs of a perfect digital sanctuary.
+
+## The New Theme
+
+While searching for some troubleshooting docs for the Mizuki theme, I found out that it has been archived and is now replaced by [Shirone](). Finally, a theme that really suits me better. But its dependencies were rough, my poor laptop couldnt run it at first because of a SIGILL error.
+
+*To be continued...*
 
 # Final Words
 
