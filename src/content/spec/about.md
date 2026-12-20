@@ -2,8 +2,6 @@
 # ✦ hello, internet stranger!
 
 I'm Mclaine, better known on many online spaces as **Mclnoot_** or **FanMclaine**.
-<br>
-我是 Mclaine；在许多网络空间里，我更为人熟知的名字是 Mclnoot_ 或 FanMclaine。
 <br><br>
 I'm a larper, tinkerer, and lifelong collector of random interests.
 <br>
@@ -85,24 +83,28 @@ A collection of things I enjoy exploring, creating, and occasionally obsessing o
 
 ## 🧩 things I've built and explored
 
-Some things that represent my interests:
+Some tech things that represent my interests (WIP):
 
+- **Frontend Development / UI/UX** - Too dumb for backend. Designing user friendly websites and discovering web frameworks.
+- **Linux Ricing** - Searching into the deepest config files of linux for eye-candy.
+- **API Shenanigans** - Creating tools, bots, and softwares from niche & public APIs.
 - **Local AI on old hardware** — Experimenting with modern language models on an old Intel laptop.
-- **Cybersecurity labs** — Learning networking, Linux, and security through hands-on practice.
-- **Centralized file server** — Exploring local network infrastructure through an academic project.
+- **Homelabbing** — Learning networking, Linux, and security through hands-on practice.
+- **School file server** — Exploring network infrastructure and computing research through an academic project.
 - **Open-source contributions** — Localization, quality assurance, and web improvements.
+- **And many more but I was lazy to list them all...**
 
-More projects and experiments can be found on my [GitHub profile](YOUR_GITHUB_URL).
+More projects and experiments can be found on my [GitHub profile](https://github.com/fanmclaine).
 
 ## 📺 other corners of my internet
 
 I already have dedicated collections for some of my interests, so I keep them separate.
 
-- [Anime collection](/anime/)
-- [Devices and hardware](/devices/)
-- [My GitHub](YOUR_GITHUB_URL)
-- [My AniList](YOUR_ANILIST_URL)
-- [My Last.fm](YOUR_LASTFM_URL)
+ [Anime collection](/anime/)
+ [Devices and hardware](/devices/)
+ [My GitHub](https://github.com/fanmclaine)
+ [My AniList](https://anilist.co/user/noo1)
+ [My Last.fm](https://last.fm/user/mclnoot)
 
 ## ✧ a little note
 
