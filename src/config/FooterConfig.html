@@ -4,12 +4,22 @@
   内容将注入在页脚版权信息上方；若文件留空或仅保留注释，则不会产生任何额外的 DOM 结构。
 -->
 <style>
-  footer img {
-    max-width: 80px;
-    height: auto;
+  .web-buttons {
+    max-width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px;
+  }
+  .web-buttons img {
+    width: 88px;
+    height: 31px;
+    max-width: 100%;
+    object-fit: contain;
   }
 </style>
-<footer style="display: flex; justify-content: center; align-items: center; gap: 1rem; margin-top: 1rem; margin-bottom: 1rem;">
+
+<div class="web-buttons">
           <img src="https://github.com/FanMclaine/fanmclaine.github.io/blob/main/misc/ralseismokingadart.gif?raw=true" alt="ralsei_smoking_a_huge_hecking_dart">
           <img src="https://github.com/FanMclaine/fanmclaine.github.io/blob/main/misc/webpassion.gif?raw=true" alt="web_design_is_my_passion">
           <img src="https://github.com/FanMclaine/fanmclaine.github.io/blob/main/misc/gaybutton.webp?raw=true" alt="this_website_is_gay">
@@ -20,4 +30,4 @@
           <img src="https://github.com/FanMclaine/fanmclaine.github.io/blob/main/misc/ublock.png?raw=true" alt="ublock_origin">
           <img src="https://github.com/FanMclaine/fanmclaine.github.io/blob/main/misc/linux.png?raw=true" alt="linux">
           <img src="https://github.com/FanMclaine/fanmclaine.github.io/blob/main/misc/nano2.gif?raw=true" alt="made_with_gnu_nano">
-</footer>
+</div>
