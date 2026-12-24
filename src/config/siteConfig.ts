@@ -74,7 +74,7 @@ export const siteConfig: SiteConfig = withUserConfig("site", {
 			subtitle: [
 				"Hobbyist Software Developer",
 				"SysAdmin & Linux Poweruser",
-				"CTF Player // Cybersecurity Enthusiast",
+				"CTF{Player} // Cybersecurity Enthusiast",
 				"Open Source Contributor",
 				"Aspiring Computer Engineer",
 				"Artist & Designer",
