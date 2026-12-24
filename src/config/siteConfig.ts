@@ -73,11 +73,13 @@ export const siteConfig: SiteConfig = withUserConfig("site", {
 			title: "哈喽！ I'm Mclaine",
 			subtitle: [
 				"Hobbyist Software Developer",
-				"Aspiring Computer Engineer",
+				"SysAdmin & Linux Poweruser",
 				"CTF Player // Cybersecurity Enthusiast",
-				"Avid Rhythm Gamer",
-				"Touhou Non-larper",
 				"Open Source Contributor",
+				"Aspiring Computer Engineer",
+				"Artist & Designer",
+				"Rhythm Gamer",
+				"Proud Fumo Parent",
 			],
 			typewriter: {
 				// 副标题逐字显示；关闭后直接显示完整副标题。
