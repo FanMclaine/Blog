@@ -75,7 +75,7 @@ export const siteConfig: SiteConfig = withUserConfig("site", {
 				"Hobbyist Software Developer",
 				"SysAdmin & Linux Poweruser",
 				"CTF{Player} // Cybersecurity Enthusiast",
-				"Open Source Contributor",
+				"Open Source Contributor & Advocate",
 				"Aspiring Computer Engineer",
 				"Artist & Designer",
 				"Rhythm Gamer",
@@ -89,7 +89,7 @@ export const siteConfig: SiteConfig = withUserConfig("site", {
 				// 回退反向删除速度（每个字符间隔，毫秒）。
 				deleteSpeed: 41,
 				// 打字完成后停顿时间，单位为毫秒。
-				pauseTime: 2500,
+				pauseTime: 2000,
 				// 完成后是否循环播放；关闭表示只播放一次。
 				loop: true,
 			},
