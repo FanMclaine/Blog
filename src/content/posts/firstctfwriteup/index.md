@@ -1,5 +1,5 @@
 ---
-title: Fool's Mate TryHackMe
+title: Fool's Mate TryHackMe Challenge
 published: 2026-09-04
 description: "A technical cybersecurity CTF walkthrough covering Javascript analysis, browser DevTools, and a client-side vulnerability to capture the flag."
 image: "images/override.png"

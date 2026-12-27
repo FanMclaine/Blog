@@ -4,7 +4,7 @@ published: 2026-08-23
 description: "Just a chill warm-up article for this website. Documenting my switch from static HTML to Astro 6."
 image: ""
 tags: [Blogging, Astro 6, Web Development, Open Source]
-category: "Vibes"
+category: "Devlog"
 draft: false
 lang: "en"
 ---
