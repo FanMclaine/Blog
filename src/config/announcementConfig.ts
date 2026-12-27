@@ -10,7 +10,7 @@ export const announcementConfig: AnnouncementConfig = withUserConfig(
 	{
 		title: "重要通知!", // 公告标题，填空使用 i18n 字符串 Key.announcement
 		content:
-			"This website will be work in progress for an indefinite amount of time ;D", // 公告内容
+			"I am now a legit computer scientist by larping online and having a yuri profile pic.", // 公告内容
 		closable: false, // 允许用户关闭公告
 		link: {
 			enable: true, // 启用链接
