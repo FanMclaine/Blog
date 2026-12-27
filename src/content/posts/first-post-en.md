@@ -3,7 +3,7 @@ title: Finally Using A Web Framework To Start Blogging
 published: 2026-08-23
 description: "Just a chill warm-up article for this website. Documenting my switch from static HTML to Astro 6."
 image: ""
-tags: [Blogging, Astro 6, Web Development]
+tags: [Blogging, Astro 6, Web Development, Open Source]
 category: "Vibes"
 draft: false
 lang: "en"
