@@ -82,6 +82,10 @@ I am using Fedora Linux 44 as my operating system for this activity.
     version: 1.2.0-dev (build 13685, commit 5f8595928)
     built with GNU 16.2.1 for Linux x86_64
     ```
+    We can also confirm by running `./build/bin/llama-cli -m /model-file.gguf` and see if there are any errors present (there should be none and it won't ask for any missing drivers or extensions)
+
+
+    Our i3-370M can also host the web server and API by `./build/bin/llama-server -m /model-file.gguf -t 2 -c 1024`. No errors or warnings should also be present when running this. 
 :::
 
 # Benchmarks on llama-bench
