@@ -1,7 +1,7 @@
 ---
 title: "LLMs on a 1st Generation i3 CPU: Benchmarking llama.cpp Without AVX"
 published: 2026-12-26
-description: "A series where I run modern open-weight AI models on legacy laptops. This blog focuses on compiling llama.cpp to my CPU to run and benchmark quantized LLMs like SmolLm2 with sub-2B parameters."
+description: "A series where I run modern open-weight AI on legacy laptops. This blog focuses on compiling llama.cpp to my CPU to run and benchmark quantized SmolLm2 with sub-2B parameters."
 image: "image.png"
 tags: [AI, Local AI, Small Language Model (SLM), llama.cpp, Legacy Hardware, Large Language Model (LLM), Open Source]
 category: "Laboratory"
@@ -94,7 +94,7 @@ Then test the flagship SmolLm2 with 1.7B parameters, quantized at 4 bits.
 We will be testing using the following arguments:
 - `-p 128, 512` Prompt Processing. Sets the number of prompt tokens that the model "reads". `128` for short prompts and `512` to test medium prompts.
 - `-n 38, 128` Token Generation. Lets the model generate the exact number of tokens (`38` tokens, then `128` tokens)
-- `-r 5` Repititions. Does the benchmark five times for precise results.
+- `-r 5` Repetitions. Does the benchmark five times for precise results.
 - `-t 2` The number of cores to use. In this case, our CPU only has 2 physical cores.
 
 ## SmolLM2 with 360M Parameters
@@ -115,6 +115,7 @@ We will be testing using the following arguments:
 
 `build: 5f8595928 (13685)`
 
+Surprisingly, the AI model can read prompts and generate answers matching that of normal human reading speed on an ancient CPU not designed for this type of stuff.
 
 ## Flagship SmolLM2 with 1.7B Parameters
 
@@ -133,7 +134,9 @@ We will be testing using the following arguments:
 
 `build: 5f8595928 (13685)`
 
-We can also see that the **360M model** is approximately:
+It is noticeable how much our CPU fell off when running 1B parameter models. Down from single digit speeds to over less than a second in processing and generating 1 token.
+
+We can see that the **360M model** is approximately:
 - **9.6×** faster at processing prompts at 128 tokens (`pp128`).
 - **9.8×** faster at processing prompts at 512 tokens (`pp5121`).
 - **8.2×** faster at generating 38 tokens (`tg38`).
@@ -142,3 +145,13 @@ We can also see that the **360M model** is approximately:
 Compared to the **1.7B model** .
 
 A very substantial difference in performance.
+
+# Takeaways 
+
+It is clear that our **i3-370M** can run and even self-host AI models, however models larger than 1B parameters may be impractical for productivity. 
+Practicality-wise, sub 2B or 1B parameter models are only best at summarizing or transforming texts. So if you want a nice text processor and have an aging hardware lying around, it is time to recycle that e-waste ;D. 
+
+With the current limited technology of my time of writing this, I'm optimistic about how Small Language Models (SLM) might excel enough in reasoning and real-world knowledge in the near future.
+
+
+I'll discuss soon in my next blogs on how to optimize and push this 1st Generation hardware to host more sub-2b models and Large Language Models efficiently and faster.
