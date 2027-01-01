@@ -33,6 +33,11 @@ export const profileConfig: ProfileConfig = withUserConfig("profile", {
 			url: "https://github.com/FanMclaine",
 		},
 		{
+			name: "X / Twitter",
+			icon: "fa7-brands:x-twitter",
+			url: "https://x.com/Mclnoot",
+		},
+		{
 			name: "Fediverse",
 			icon: "fa7-brands:fediverse",
 			url: "https://miruku.cafe/@Mclnoot",
